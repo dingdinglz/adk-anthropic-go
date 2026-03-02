@@ -28,7 +28,7 @@ import (
 	"github.com/anthropics/anthropic-sdk-go/vertex"
 	"google.golang.org/genai"
 
-	"github.com/Alcova-AI/adk-anthropic-go/converters"
+	"github.com/dingdinglz/adk-anthropic-go/converters"
 	"google.golang.org/adk/model"
 )
 

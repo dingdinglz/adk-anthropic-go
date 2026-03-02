@@ -1,4 +1,4 @@
-module github.com/Alcova-AI/adk-anthropic-go
+module github.com/dingdinglz/adk-anthropic-go
 
 go 1.24.4
 
